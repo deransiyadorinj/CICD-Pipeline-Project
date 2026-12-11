@@ -297,3 +297,6 @@ After pushing to GitHub and testing a demo Pull Request, save screenshots in a `
 - Add a **Python version matrix** (`3.11`, `3.12`, `3.13`) in `ci.yml` for cross-version verification.
 - Add **security dependency scanning** (e.g., `pip-audit` or GitHub Dependabot).
 - Add **Continuous Deployment (CD)** stage triggered only on `main` (e.g., building a release artifact or deploying to a staging environment after all CI checks pass).
+## CI/CD Pipeline Validation
+
+This project uses GitHub Actions to automatically run Ruff code quality checks and Pytest tests before allowing changes to be merged into the main branch.
